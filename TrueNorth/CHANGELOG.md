@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.2
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with `/fc new`.
+- A shout out to the guild Leave it to Cleaver.
+
 ## 0.3.1
 
 Fully restart the game after updating.
