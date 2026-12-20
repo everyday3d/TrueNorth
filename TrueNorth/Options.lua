@@ -24,6 +24,8 @@ local LEFT = {
     { "compassLocked", "Lock it (untick to drag it)" },
 }
 local RIGHT = {
+    { "Quests" },
+    { "autoTurnIn", "Hand in finished quests for me (Shift = by hand)" },
     { "Hide the compass" },
     { "compassHideCombat", "In combat" },
     { "compassHideResting", "In cities and inns (resting)" },

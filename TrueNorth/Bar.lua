@@ -209,9 +209,11 @@ function addon.CompassMenu()
         Switch("My quests", "showQuests"),
         Switch("My map pins", "showPins"),
         Switch("My group", "showParty"),
+        Switch("Hand in finished quests", "autoTurnIn"),
         Switch("Lock the compass", "compassLocked"),
     }
     items[#items + 1] = Switch("Glow when closing in", "compassGlow")
+    if db.autoTurnIn == true and addon.TurnInElsewhere and addon.TurnInElsewhere() then items[#items + 1] = { text = "     (Forever Lazy is handing them in)", fn = function() end } end
     items[#items + 1] = { text = "Skin: " .. addon.CompassSkinName() .. "  (click for the next)", fn = function() addon.CompassNextSkin(); addon.RefreshOptions() end }
     if #db.pins > 0 then items[#items + 1] = { text = "Remove all my pins (" .. #db.pins .. ")", fn = function() addon.Pins.Clear() end } end
     if addon.ThankSettings and not addon.ThankQuiet() then

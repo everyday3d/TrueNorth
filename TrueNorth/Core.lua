@@ -15,6 +15,7 @@ local DEFAULTS = {
     compassHideCombat = false, compassHideResting = false, compassHideTaxi = false, compassHideInstance = true,
     showQuests = true, showPins = true, showParty = true, showBody = true,
     useQuestie = true, questieButtons = true,
+    autoTurnIn = false,
     units = "yd",
     compassSplit = true,            -- (shared code: there are no older arrow settings to take over)
 }

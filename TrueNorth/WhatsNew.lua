@@ -1,6 +1,12 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.4.0", changes = {
+        "Fully restart the game after updating (this version adds a new file).",
+        "TrueNorth can hand in your finished quests for you. It is off by default: turn it on in Options (\"Hand in finished quests for me\") or from the right-click menu on the compass.",
+        "It only hands in quests that are done. It never accepts a quest, and when a quest gives a choice of rewards it stops and lets you pick. Hold Shift to do it by hand.",
+        "If Forever Lazy is already handing in your quests, TrueNorth stays quiet so the two never fight over the same quest.",
+    } },
     { version = "0.3.2", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /fc new.",
@@ -30,8 +36,5 @@ ns.NewsData = {
     } },
     { version = "0.1.16", changes = {
         "A mount trinket that was already on when you mounted no longer stays on after you get off.",
-    } },
-    { version = "0.1.15", changes = {
-        "Trade skills: /lazy crafts or /fc crafts opens a small window with your trade skill levels. /lazy is only taken when Forever Lazy is not installed.",
     } },
 }

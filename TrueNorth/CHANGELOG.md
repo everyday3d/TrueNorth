@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- TrueNorth can hand in your finished quests for you. It is off by default: turn it on in Options ("Hand in finished quests for me") or from the right-click menu on the compass.
+- It only hands in quests that are done. It never accepts a quest, and when a quest gives a choice of rewards it stops and lets you pick. Hold Shift to do it by hand.
+- If Forever Lazy is already handing in your quests, TrueNorth stays quiet so the two never fight over the same quest.
+
 ## 0.3.2
 
 Fully restart the game after updating (this version adds a new file).
