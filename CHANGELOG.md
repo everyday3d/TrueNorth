@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1
+
+### Changed
+- If the guild map keeps hitting an error, it now switches itself off and tells you.
+
 ## 0.5.0
 
 ### New

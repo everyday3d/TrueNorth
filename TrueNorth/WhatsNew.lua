@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.5.1", changes = {
+        "If the guild map keeps hitting an error, it now switches itself off and tells you.",
+    } },
     { version = "0.5.0", changes = {
         "Guild members on the map: see them as class-coloured dots with a green ring on the world map and minimap. Off until you tick it (options, the compass's right-click menu, or /tn guild); it works both ways, guild only.",
         "It works with OpenMap too: guild members sharing with OpenMap show on your map, and see you.",
@@ -31,11 +34,5 @@ ns.NewsData = {
     { version = "0.3.0", changes = {
         "Fully restart the game after updating.",
         "The addon folder is now TrueNorth. Your settings and pins move over by themselves. A small ForeverLazyCompass folder comes with it to carry them; delete it after your first login if you like.",
-    } },
-    { version = "0.2.0", changes = {
-        "Fully restart the game after updating (this version adds a new file).",
-        "ForeverLazy Compass is now TrueNorth, with a new logo. Your settings and pins are kept. The addon folder keeps its old name.",
-        "Thank people who buff you: right-click the bar to switch it on (off to start with). Thank with /thank, your own emote or a whisper.",
-        "/truenorth opens the same commands as /fc.",
     } },
 }
