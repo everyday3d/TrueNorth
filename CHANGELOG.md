@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0
+
+### New
+- Guild members on the map: see them as class-coloured dots with a green ring on the world map and minimap. Off until you tick it (options, the compass's right-click menu, or /tn guild); it works both ways, guild only.
+- It works with OpenMap too: guild members sharing with OpenMap show on your map, and see you.
+- Restart the game after updating.
+
 ## 0.4.2
 
 ### Changed

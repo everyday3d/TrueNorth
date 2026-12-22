@@ -1,6 +1,11 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.5.0", changes = {
+        "Guild members on the map: see them as class-coloured dots with a green ring on the world map and minimap. Off until you tick it (options, the compass's right-click menu, or /tn guild); it works both ways, guild only.",
+        "It works with OpenMap too: guild members sharing with OpenMap show on your map, and see you.",
+        "Restart the game after updating.",
+    } },
     { version = "0.4.2", changes = {
         "Quest, creature and item data updated from QuestieDB 1.1.16.",
     } },
@@ -32,9 +37,5 @@ ns.NewsData = {
         "ForeverLazy Compass is now TrueNorth, with a new logo. Your settings and pins are kept. The addon folder keeps its old name.",
         "Thank people who buff you: right-click the bar to switch it on (off to start with). Thank with /thank, your own emote or a whisper.",
         "/truenorth opens the same commands as /fc.",
-    } },
-    { version = "0.1.18", changes = {
-        "Fully restart the game after updating (this version adds a new file).",
-        "/fc debug now also prints your version, any errors, and why the riding set did or didn't go on (/fc why does the same).",
     } },
 }

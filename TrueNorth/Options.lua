@@ -13,6 +13,7 @@ local LEFT = {
     { "showPins", "My map pins (Alt + click the world map)" },
     { "showParty", "My group" },
     { "showBody", "My body when I am a ghost" },
+    { "guildMap", "Guild on the map (shows me to them, OpenMap too)" },
     { "How it looks" },
     { "compassDirections", "Directions N, E, S and W" },
     { "compassDistance", "Distance under each marker" },

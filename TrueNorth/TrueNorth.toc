@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: TrueNorth
 ## Notes: A compass bar for WoW Forever: directions, your quest targets and hand-ins, your own map pins, your group and your body. Works with Questie.
-## Version: 0.4.2
-## X-Whats-New: 0.4.2 | Quest data from QuestieDB 1.1.16.
+## Version: 0.5.0
+## X-Whats-New: 0.5.0 | Guild members on the map. | Works with OpenMap.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Website: https://github.com/everyday3d/TrueNorth
@@ -33,4 +33,5 @@ Carrot.lua
 Thanks.lua
 Crafts.lua
 Bar.lua
+GuildMap.lua
 Options.lua
