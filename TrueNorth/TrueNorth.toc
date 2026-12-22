@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: TrueNorth
 ## Notes: A compass bar for WoW Forever: directions, your quest targets and hand-ins, your own map pins, your group and your body. Works with Questie.
-## Version: 0.4.0
-## X-Whats-New: 0.4.0 | Hand in finished quests for you (off by default). Restart the game.
+## Version: 0.4.1
+## X-Whats-New: 0.4.1 | No more skulls where nothing needs killing.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Website: https://github.com/everyday3d/TrueNorth

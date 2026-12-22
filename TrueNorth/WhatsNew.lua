@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.4.1", changes = {
+        "The compass no longer shows a skull where nothing needs killing: a quest item to use shows that item's picture, and a friendly person to talk to shows a speech bubble.",
+    } },
     { version = "0.4.0", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "TrueNorth can hand in your finished quests for you. It is off by default: turn it on in Options (\"Hand in finished quests for me\") or from the right-click menu on the compass.",
@@ -33,8 +36,5 @@ ns.NewsData = {
     } },
     { version = "0.1.17", changes = {
         "Quest data updated to QuestieDB 1.1.14: new creature and object spots.",
-    } },
-    { version = "0.1.16", changes = {
-        "A mount trinket that was already on when you mounted no longer stays on after you get off.",
     } },
 }
