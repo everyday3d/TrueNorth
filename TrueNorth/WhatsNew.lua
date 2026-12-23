@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.5.4", changes = {
+        "Type /way 45 60 to put a pin on the compass. Your pins now show as a teal flag.",
+    } },
     { version = "0.5.3", changes = {
         "Compass skins are picked from a list that shows each one, not clicked through one at a time.",
         "BoxerUI is out: your whole screen in one glass look, compass included. Find it on CurseForge.",

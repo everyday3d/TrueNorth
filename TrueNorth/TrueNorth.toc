@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: TrueNorth
 ## Notes: A compass bar for WoW Forever: directions, your quest targets and hand-ins, your own map pins, your group and your body. Works with Questie.
-## Version: 0.5.3
-## X-Whats-New: 0.5.3 | Pick your compass skin from a list that shows each one.
+## Version: 0.5.4
+## X-Whats-New: 0.5.4 | /way puts a pin on the compass, and your pins show as a teal flag.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Website: https://github.com/everyday3d/TrueNorth

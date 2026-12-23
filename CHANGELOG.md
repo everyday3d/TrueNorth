@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.4
+
+### New
+- Type `/way 45 60` (with a name if you like) to put a pin on the compass; `/way clear` removes your pins. TomTom and Forever Lazy keep their own `/way`.
+- Pins you type or drop show as a teal flag.
+
 ## 0.5.3
 
 ### Changed
