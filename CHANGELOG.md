@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.2
+
+### Fixed
+- Guild map: your own dot no longer shows on your minimap (a surname could stop your own messages being recognised), and positions update every 4 seconds instead of 15.
+
 ## 0.5.1
 
 ### Changed

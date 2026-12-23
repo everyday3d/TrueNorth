@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.5.2", changes = {
+        "Guild map: your own dot is gone from your minimap, and positions update every 4 seconds.",
+    } },
     { version = "0.5.1", changes = {
         "If the guild map keeps hitting an error, it now switches itself off and tells you.",
     } },
