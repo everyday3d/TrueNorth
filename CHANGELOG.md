@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.3
+
+### Changed
+- Picking a compass skin: right-click the compass, choose Skin, and pick from a list that shows each one. No more clicking through them one at a time.
+
+### Also
+- [BoxerUI](https://www.curseforge.com/wow/addons/boxerui) is out: the whole screen in one glass look, compass included.
+
 ## 0.5.2
 
 ### Fixed

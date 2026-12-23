@@ -39,6 +39,10 @@ Sharing one bar needs a Forever Lazy version **newer than 0.35.1**. With 0.35.1 
 There is one bar, drawn by TrueNorth. Forever Lazy adds your next stop to it, and its own quest markers take the place of
 TrueNorth's. The first time, the bar takes over Forever Lazy's compass settings and position.
 
+## Want the whole screen done?
+
+[BoxerUI](https://www.curseforge.com/wow/addons/boxerui) has this compass built in, along with bars, frames, chat, bags and a talent planner in one glass look.
+
 ## Commands
 
 `/fc` (on or off), `/fc pin [x y] [name]`, `/fc pins [clear]`, `/fc lock`, `/fc options`, `/fc crafts` (or `/lazy crafts`), `/fc thank`, `/fc debug` (`/truenorth` works too)
