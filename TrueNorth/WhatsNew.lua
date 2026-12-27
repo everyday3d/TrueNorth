@@ -1,15 +1,19 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.5.5", changes = {
+        "Quest data rebuilt from QuestieDB 1.1.17.",
+    } },
     { version = "0.5.4", changes = {
-        "Type /way 45 60 to put a pin on the compass. Your pins now show as a teal flag.",
+        "Type /way 45 60 (with a name if you like) to put a pin on the compass; /way clear removes your pins. TomTom and Forever Lazy keep their own /way.",
+        "Pins you type or drop show as a teal flag.",
     } },
     { version = "0.5.3", changes = {
-        "Compass skins are picked from a list that shows each one, not clicked through one at a time.",
-        "BoxerUI is out: your whole screen in one glass look, compass included. Find it on CurseForge.",
+        "Picking a compass skin: right-click the compass, choose Skin, and pick from a list that shows each one. No more clicking through them one at a time.",
+        "BoxerUI is out: the whole screen in one glass look, compass included.",
     } },
     { version = "0.5.2", changes = {
-        "Guild map: your own dot is gone from your minimap, and positions update every 4 seconds.",
+        "Guild map: your own dot no longer shows on your minimap (a surname could stop your own messages being recognised), and positions update every 4 seconds instead of 15.",
     } },
     { version = "0.5.1", changes = {
         "If the guild map keeps hitting an error, it now switches itself off and tells you.",
@@ -24,25 +28,5 @@ ns.NewsData = {
     } },
     { version = "0.4.1", changes = {
         "The compass no longer shows a skull where nothing needs killing: a quest item to use shows that item's picture, and a friendly person to talk to shows a speech bubble.",
-    } },
-    { version = "0.4.0", changes = {
-        "Fully restart the game after updating (this version adds a new file).",
-        "TrueNorth can hand in your finished quests for you. It is off by default: turn it on in Options (\"Hand in finished quests for me\") or from the right-click menu on the compass.",
-        "It only hands in quests that are done. It never accepts a quest, and when a quest gives a choice of rewards it stops and lets you pick. Hold Shift to do it by hand.",
-        "If Forever Lazy is already handing in your quests, TrueNorth stays quiet so the two never fight over the same quest.",
-    } },
-    { version = "0.3.2", changes = {
-        "Fully restart the game after updating (this version adds a new file).",
-        "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /fc new.",
-        "A shout out to the guild Leave it to Cleaver.",
-    } },
-    { version = "0.3.1", changes = {
-        "Fully restart the game after updating.",
-        "Quest data rebuilt from QuestieDB 1.1.15.",
-        "After an update, what changed is shown in chat, once.",
-    } },
-    { version = "0.3.0", changes = {
-        "Fully restart the game after updating.",
-        "The addon folder is now TrueNorth. Your settings and pins move over by themselves. A small ForeverLazyCompass folder comes with it to carry them; delete it after your first login if you like.",
     } },
 }

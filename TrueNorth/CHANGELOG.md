@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.5
+
+### Changed
+- Quest data rebuilt from QuestieDB 1.1.17.
+
 ## 0.5.4
 
 ### New
