@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.6.1", changes = {
+        "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
+        "Quest data is brought up to date.",
+    } },
     { version = "0.6.0", changes = {
         "The options page has a new look: a title band, a switch for each setting and teal buttons.",
         "Fully quit and restart the game after updating (there is a new file).",
@@ -26,8 +30,5 @@ ns.NewsData = {
         "Guild members on the map: see them as class-coloured dots with a green ring on the world map and minimap. Off until you tick it (options, the compass's right-click menu, or /tn guild); it works both ways, guild only.",
         "It works with OpenMap too: guild members sharing with OpenMap show on your map, and see you.",
         "Restart the game after updating.",
-    } },
-    { version = "0.4.2", changes = {
-        "Quest, creature and item data updated from QuestieDB 1.1.16.",
     } },
 }

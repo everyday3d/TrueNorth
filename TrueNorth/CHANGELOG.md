@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1
+
+### Changed
+- Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.
+- Quest data is brought up to date.
+
 ## 0.6.0
 
 ### Changed
