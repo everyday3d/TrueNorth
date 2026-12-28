@@ -60,3 +60,9 @@ Type `/fc debug` in chat. It prints your version and any errors from this addon 
 ## Licence
 
 GPL-3.0-or-later. Quest data comes from Questie (GPL-3.0); built on HereBeDragons, CallbackHandler and LibStub. See `media/CREDITS.txt`.
+
+## Get BoxerUI
+
+[![BoxerUI: the all-in-one UI](https://raw.githubusercontent.com/everyday3d/BoxerUI/main/art/header.png)](https://www.curseforge.com/wow/addons/boxerui)
+
+**[BoxerUI](https://www.curseforge.com/wow/addons/boxerui)** is our all-in-one UI: one download, one glass look, one very good boxer.
