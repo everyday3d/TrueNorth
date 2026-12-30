@@ -34,20 +34,13 @@ Questie is optional.
   To do that, TrueNorth answers in TomTom's place, for Questie only. You can switch this off in the settings.
   With TomTom installed, those buttons go to TomTom as usual.
 
-## With Forever Lazy
-
-Sharing one bar needs a Forever Lazy version **newer than 0.35.1**. With 0.35.1 or older you will see two compasses: switch Forever Lazy's off with `/lazy compass`.
-
-There is one bar, drawn by TrueNorth. Forever Lazy adds your next stop to it, and its own quest markers take the place of
-TrueNorth's. The first time, the bar takes over Forever Lazy's compass settings and position.
-
 ## Want the whole screen done?
 
 [BoxerUI](https://www.curseforge.com/wow/addons/boxerui) has this compass built in, along with bars, frames, chat, bags and a talent planner in one glass look.
 
 ## Commands
 
-`/fc` (on or off), `/fc pin [x y] [name]`, `/fc pins [clear]`, `/fc lock`, `/fc options`, `/fc crafts` (or `/lazy crafts`), `/fc thank`, `/fc debug` (`/truenorth` works too)
+`/fc` (on or off), `/fc pin [x y] [name]`, `/fc pins [clear]`, `/fc lock`, `/fc options`, `/fc crafts`, `/fc thank`, `/fc debug` (`/truenorth` works too)
 
 ## Install
 
