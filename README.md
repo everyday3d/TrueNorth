@@ -10,7 +10,7 @@ A compass bar for WoW Forever. It shows:
 - **Your quests:** the nearest place for each one, and where to hand it in
 - **Your own map pins:** Alt + left-click the world map, or `/fc pin 45 60`. Right-click a pin on a map to remove it
 - **Your group,** by initial and class colour (outdoors; the game gives addons no positions in dungeons)
-- **Your body** when you are a ghost
+- **Your body** when you are a ghost, with the spirit healer beside it and the distance to each
 
 Right-click the bar for a quick menu, and hover a marker to see what it is. Drag the bar to move it.
 

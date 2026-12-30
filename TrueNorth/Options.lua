@@ -12,7 +12,7 @@ local LEFT = {
     { "showQuests", "My quests: targets and hand-ins" },
     { "showPins", "My map pins (Alt + click the world map)" },
     { "showParty", "My group" },
-    { "showBody", "My body when I am a ghost" },
+    { "showBody", "My body and spirit healer when I am a ghost" },
     { "guildMap", "Guild on the map (shows me to them, OpenMap too)" },
     { "How it looks" },
     { "compassDirections", "Directions N, E, S and W" },

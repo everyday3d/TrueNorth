@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.0
+
+### New
+- Corpse run helper: release your spirit and the compass shows the spirit healer beside your tombstone, each with its distance. It goes with the **My body and spirit healer when I am a ghost** switch.
+
 ## 0.6.1
 
 ### Changed

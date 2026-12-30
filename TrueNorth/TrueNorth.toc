@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: TrueNorth
 ## Notes: A compass bar for WoW Forever: directions, your quest targets and hand-ins, your own map pins, your group and your body. Works with Questie.
-## Version: 0.6.1
-## X-Whats-New: 0.6.1 | Rounder corners and fresh quest data.
+## Version: 0.7.0
+## X-Whats-New: 0.7.0 | Corpse run helper: the spirit healer beside your tombstone.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Website: https://github.com/everyday3d/TrueNorth

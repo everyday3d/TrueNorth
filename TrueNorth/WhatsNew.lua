@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.7.0", changes = {
+        "Corpse run helper: release your spirit and the compass shows the spirit healer beside your tombstone, each with its distance. It goes with the My body and spirit healer when I am a ghost switch.",
+    } },
     { version = "0.6.1", changes = {
         "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
         "Quest data is brought up to date.",
@@ -25,10 +28,5 @@ ns.NewsData = {
     } },
     { version = "0.5.1", changes = {
         "If the guild map keeps hitting an error, it now switches itself off and tells you.",
-    } },
-    { version = "0.5.0", changes = {
-        "Guild members on the map: see them as class-coloured dots with a green ring on the world map and minimap. Off until you tick it (options, the compass's right-click menu, or /tn guild); it works both ways, guild only.",
-        "It works with OpenMap too: guild members sharing with OpenMap show on your map, and see you.",
-        "Restart the game after updating.",
     } },
 }

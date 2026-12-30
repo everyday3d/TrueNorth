@@ -8,7 +8,7 @@ A compass bar for WoW Forever. It shows:
 - **Your quests:** the nearest place for each one, and where to hand it in
 - **Your own map pins:** Alt + left-click the world map, or `/fc pin 45 60`. Right-click a pin on a map to remove it
 - **Your group,** by initial and class colour (outdoors; the game gives addons no positions in dungeons)
-- **Your body** when you are a ghost
+- **Your body** when you are a ghost, with the spirit healer beside it and the distance to each
 
 Right-click the bar for a quick menu, and hover a marker to see what it is. Drag the bar to move it.
 
@@ -58,3 +58,9 @@ Type `/fc debug` in chat. It prints your version and any errors from this addon 
 ## Licence
 
 GPL-3.0-or-later. Quest data comes from Questie (GPL-3.0); built on HereBeDragons, CallbackHandler and LibStub. See `media/CREDITS.txt`.
+
+## Get BoxerUI
+
+[![BoxerUI: the all-in-one UI](https://raw.githubusercontent.com/everyday3d/BoxerUI/main/art/header.png)](https://www.curseforge.com/wow/addons/boxerui)
+
+**[BoxerUI](https://www.curseforge.com/wow/addons/boxerui)** is our all-in-one UI: one download, one glass look, one very good boxer.
