@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.1
+
+### Changed
+- Quest, creature and item data updated from QuestieDB 1.1.20.
+
 ## 0.7.0
 
 ### New
